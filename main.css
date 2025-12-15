@@ -1,0 +1,81 @@
+body {
+	margin: 0px;
+	background-color: #FFFAF1;
+}
+img {
+	max-width: 800px;
+	max-width: 100%;
+	max-height: 500px;
+	margin-left: auto;
+	margin-right: auto;
+	padding-bottom: 0px;
+}
+
+.article {
+	max-width: 1100px;
+	margin-left: auto;
+	margin-right: auto;
+	margin-top: 5px;
+	margin-bottom: 0px;
+	padding-left: 15px;
+	padding-right: 15px;
+	font-size: 18px;
+	font-family: "Libre Franklin", sans-serif;
+}
+.header {
+	background-color: #6c7a89;
+	border-style: solid;
+	border-width: 3px;
+	margin-bottom: 5px;
+	font-family: "Libre Franklin", sans-serif;
+	font-weight: extra-bold;
+}
+.caption {
+	margin: 0px;
+	font-size: 15px;
+	color: #6c7a89;
+}
+.byline {
+	margin: 8px;
+	margin-top: 0px;
+	margin-left: 15px;
+	max-width: 1100px;
+}
+h1 {
+	padding-bottom: 0px;
+	margin-bottom: 5px;
+	margin-left: 5px;
+	max-width: 1100px;
+}
+
+.side-by-side {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 10px;
+}
+@media (max-width: 800px) {
+	.side-by-side {
+		grid-template-columns: 1fr;
+	}
+}
+
+.quote {
+	margin-left: auto;
+	margin-right: auto;
+	max-width: 75%;
+	margin-top: 35px;
+	margin-bottom: 35px;
+	padding: 5px;
+	text-align: center;
+}
+
+.footer {
+	font-family: "Libre Franklin", sans-serif;
+	background-color: #6c7a89;
+	border-style: solid;
+	border-width: 1px;
+	padding: 5px;
+	margin: 0px;
+
+
+}
